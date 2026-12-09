@@ -64,4 +64,4 @@ Allow: /
 User-agent: Googlebot
 Allow: /
 
-Sitemap: https://props2us.com/sitemap.xml
+Sitemap: https://www.props2us.com/sitemap.xml
